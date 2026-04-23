@@ -1,0 +1,69 @@
+queries:
+  - "natural emollient supplier cosmetics"
+  - "animal derived emollient supplier"
+  - "specialty emollient manufacturer personal care"
+  - "oil based emollient cosmetic raw materials"
+  - "anhydrous balm raw materials supplier"
+  - "cosmetic lipids supplier natural"
+  - "personal care specialty oils manufacturer"
+  - "skin care raw materials emollient oils"
+  - "natürliche Emollients Kosmetik Rohstoffe"
+  - "Kosmetikrohstoffe Emollient Öle Lieferant"
+  - "surowce kosmetyczne emolienty olejowe"
+  - "dostawca emolientów kosmetycznych naturalnych"
+  - "ingrédients cosmétiques émollients naturels"
+  - "matières premières cosmétiques huiles émollientes"
+  - "ingredienti cosmetici emollienti naturali"
+  - "materias primas cosméticas emolientes naturales"
+  - "日本 化粧品原料 エモリエント オイル"
+  - "中国 化妆品原料 润肤油 供应商"
+
+max_results: 25
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "emollient"
+  - "emollients"
+  - "personal care"
+  - "cosmetic raw materials"
+  - "specialty oils"
+  - "cosmetic lipids"
+  - "skin care ingredients"
+  - "Emollient"
+  - "emolienty"
+  - "émollients"
+  - "化粧品原料"
+  - "润肤"
+
+exclude_keywords:
+  - "retail"
+  - "consumer"
+  - "shop"
+  - "beauty blog"
+  - "news"
+  - "market report"
+  - "directory"
+  - "review"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 14
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: ""
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

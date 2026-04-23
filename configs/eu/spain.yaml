@@ -1,0 +1,61 @@
+queries:
+  - "oleochemical manufacturer Spain"
+  - "cosmetic ingredients supplier Spain"
+  - "leather chemical supplier Spain"
+  - "shoe care manufacturer Spain"
+  - "animal health ingredient supplier Spain"
+  - "specialty chemical distributor Spain"
+  - "emollient raw material supplier Spain"
+  - "industrial oils supplier Spain"
+  - "fabricante oleoquímico España"
+  - "proveedor ingredientes cosméticos España"
+  - "proveedor química para cuero España"
+  - "fabricante cuidado del calzado España"
+  - "distribuidor química especialidad España"
+  - "materias primas cosméticas España"
+  - "materias primas veterinarias España"
+  - "aceites industriales proveedor España"
+
+max_results: 20
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "es-es"
+
+include_keywords:
+  - "fabricante"
+  - "proveedor"
+  - "distribuidor"
+  - "ingredientes cosméticos"
+  - "química para cuero"
+  - "oleoquímico"
+  - "materias primas"
+
+exclude_keywords:
+  - "tienda"
+  - "minorista"
+  - "blog"
+  - "noticias"
+  - "informe"
+  - "directorio"
+  - "empleo"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: "Europe"
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

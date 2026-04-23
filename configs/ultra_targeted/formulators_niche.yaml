@@ -1,0 +1,64 @@
+queries:
+  - "formulator leather care raw materials"
+  - "formulation company shoe care raw materials"
+  - "specialty ingredient house leather treatment"
+  - "R&D leather care ingredients supplier"
+  - "formulation ingredients conditioning balm supplier"
+  - "raw materials for leather conditioner manufacturer"
+  - "ingredient house personal care oils"
+  - "specialty raw materials balm formulation"
+  - "Formulierer Lederpflege Rohstoffe"
+  - "Rohstoffe Lederkonditionierer Hersteller"
+  - "surowce do formulacji pielęgnacji skóry"
+  - "dostawca surowców balsam do skóry"
+  - "matières premières formulation entretien cuir"
+  - "fornitore materie prime formulazione cura pelle"
+  - "materias primas formulación cuidado cuero"
+  - "日本 レザーケア 原料 処方"
+  - "中国 皮革护理 配方 原料 供应商"
+
+max_results: 25
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "formulation"
+  - "formulator"
+  - "raw materials"
+  - "ingredients"
+  - "R&D"
+  - "leather care"
+  - "conditioning balm"
+  - "specialty raw materials"
+
+exclude_keywords:
+  - "retail"
+  - "consumer"
+  - "shop"
+  - "blog"
+  - "news"
+  - "report"
+  - "directory"
+  - "jobs"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 14
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: ""
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

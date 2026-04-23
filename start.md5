@@ -1,0 +1,87 @@
+4) Як запускати
+Європа через ddgs
+python lead_research_regions_v5.py \
+  --config config_europe_v2.yaml \
+  --provider ddgs \
+  --output-prefix europe_v5_ddgs
+Європа через serper
+export SERPER_API_KEY="ТУТ_ТВІЙ_КЛЮЧ"
+
+python lead_research_regions_v5.py \
+  --config config_europe_v2.yaml \
+  --provider serper \
+  --output-prefix europe_v5_serper
+США через ddgs
+python lead_research_regions_v5.py \
+  --config config_usa_v2.yaml \
+  --provider ddgs \
+  --output-prefix usa_v5_ddgs
+Китай через serper
+python lead_research_regions_v5.py \
+  --config config_china_v2.yaml \
+  --provider serper \
+  --output-prefix china_v5_serper
+5) Що буде на виході
+
+Наприклад для europe_v5_ddgs отримаєш:
+
+europe_v5_ddgs_raw_kept.csv — усе, що пройшло
+europe_v5_ddgs_clean.csv — це головний файл для ручної роботи
+europe_v5_ddgs.jsonl — сирий машинний формат
+europe_v5_ddgs_raw_log.csv — що і чому відсіялось
+
+Що робити далі
+
+Ось твій практичний pipeline:
+
+1.
+
+Ганяєш широко через ddgs
+бо це безкоштовно і не шкода.
+
+2.
+
+Береш найважливіші регіони / запити
+і проганяєш через serper окремо.
+
+3.
+
+Працюєш тільки з *_clean.csv
+
+4.
+
+Вручну переносиш уже відібрані компанії в свою базу.
+
+7) Як економити 250 запитів Serper
+
+Я б робив так:
+
+ddgs:
+Європа
+Азія
+США
+грубий скринінг
+serper:
+Китай
+Японія
+найцінніші 5–10 запитів по Європі
+точковий добір після тесту
+
+Тобто serper не для всього, а для:
+
+складних мов
+важливих регіонів
+добору після первинного шумного прогону
+8) Найважливіше
+
+Тепер рутину максимально спрощено:
+
+шум ріжеться сильніше
+clean-файл відділено від raw
+serper можна вмикати тільки коли треба
+дедуп став розумнішим
+
+Коли прогониш перший регіон на v5, скинь мені саме *_clean.csv — по ньому вже буде видно, чи треба:
+
+підняти min_score_keep до 13–14,
+або ще розширити blocklist.

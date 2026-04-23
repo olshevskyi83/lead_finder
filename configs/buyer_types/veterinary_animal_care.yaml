@@ -1,0 +1,50 @@
+queries:
+  - "animal health ingredient supplier"
+  - "veterinary ingredient supplier"
+  - "animal care raw materials distributor"
+  - "feed additive supplier"
+  - "pet care ingredient supplier"
+  - "animal nutrition ingredient supplier"
+  - "veterinary excipient supplier"
+  - "animal health formulation ingredients"
+  - "specialty lipids animal care"
+  - "animal derived ingredients supplier"
+
+max_results: 20
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "animal health"
+  - "veterinary"
+  - "animal care"
+  - "feed additive"
+  - "animal nutrition"
+  - "pet care"
+
+exclude_keywords:
+  - "retail"
+  - "pet shop"
+  - "blog"
+  - "news"
+  - "report"
+  - "directory"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

@@ -1,0 +1,52 @@
+queries:
+  - "shoe care manufacturer"
+  - "leather care manufacturer"
+  - "shoe polish manufacturer"
+  - "leather conditioner manufacturer"
+  - "boot care manufacturer"
+  - "dubbin manufacturer"
+  - "private label shoe care"
+  - "contract manufacturer leather care"
+  - "footwear care products manufacturer"
+  - "shoe cream manufacturer"
+
+max_results: 20
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "shoe care"
+  - "leather care"
+  - "shoe polish"
+  - "leather conditioner"
+  - "dubbin"
+  - "footwear care"
+  - "shoe cream"
+
+exclude_keywords:
+  - "retail"
+  - "amazon"
+  - "ebay"
+  - "consumer"
+  - "blog"
+  - "news"
+  - "report"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

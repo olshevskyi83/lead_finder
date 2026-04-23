@@ -1,0 +1,71 @@
+queries:
+  - "mink oil leather care manufacturer"
+  - "mink oil leather conditioner manufacturer"
+  - "mink oil leather treatment supplier"
+  - "leather care products mink oil"
+  - "manufacturer mink oil leather balm"
+  - "supplier leather conditioner mink oil"
+  - "natural leather oil manufacturer"
+  - "leather treatment specialty oils supplier"
+  - "Hersteller Lederpflege Nerzöl"
+  - "Nerzöl Lederpflege Hersteller"
+  - "Lieferant Lederkonditionierer Nerzöl"
+  - "producent pielęgnacja skóry olej norkowy"
+  - "dostawca olej norkowy do skóry"
+  - "fabricant entretien cuir huile de vison"
+  - "fornitore olio di visone cura pelle"
+  - "fabricante aceite de visón cuidado cuero"
+  - "日本 ミンクオイル レザーケア メーカー"
+  - "中国 貂油 皮革护理 生产商"
+
+max_results: 25
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "mink oil"
+  - "Nerzöl"
+  - "olej norkowy"
+  - "huile de vison"
+  - "olio di visone"
+  - "aceite de visón"
+  - "ミンクオイル"
+  - "貂油"
+  - "leather care"
+  - "leather conditioner"
+  - "leather balm"
+  - "leather treatment"
+
+exclude_keywords:
+  - "retail"
+  - "consumer"
+  - "shop"
+  - "amazon"
+  - "ebay"
+  - "blog"
+  - "news"
+  - "review"
+  - "market report"
+  - "directory"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 14
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: ""
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

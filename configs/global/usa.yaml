@@ -1,0 +1,60 @@
+queries:
+  - "oleochemical manufacturer USA"
+  - "cosmetic ingredient supplier USA"
+  - "leather chemical supplier USA"
+  - "shoe care manufacturer USA"
+  - "animal health ingredient supplier USA"
+  - "specialty chemical distributor USA"
+  - "emollient raw material supplier USA"
+  - "industrial oils supplier USA"
+  - "personal care raw materials distributor USA"
+  - "contract manufacturer leather care USA"
+  - "private label shoe care USA"
+  - "specialty fats supplier USA"
+
+max_results: 25
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "us-en"
+
+include_keywords:
+  - "manufacturer"
+  - "supplier"
+  - "distributor"
+  - "ingredients"
+  - "raw materials"
+  - "personal care"
+  - "specialty chemicals"
+  - "leather care"
+  - "animal health"
+
+exclude_keywords:
+  - "retail"
+  - "consumer"
+  - "shop"
+  - "blog"
+  - "news"
+  - "market report"
+  - "directory"
+  - "jobs"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: "USA"
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

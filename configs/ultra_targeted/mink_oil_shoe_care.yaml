@@ -1,0 +1,71 @@
+queries:
+  - "mink oil shoe care manufacturer"
+  - "mink oil shoe polish manufacturer"
+  - "mink oil boot care manufacturer"
+  - "mink oil shoe cream supplier"
+  - "footwear care mink oil manufacturer"
+  - "boot conditioner mink oil supplier"
+  - "shoe grease manufacturer mink oil"
+  - "shoe care products with mink oil"
+  - "Nerzöl Schuhpflege Hersteller"
+  - "Nerzöl Schuhcreme Hersteller"
+  - "producent olej norkowy do butów"
+  - "pielęgnacja obuwia olej norkowy producent"
+  - "fabricant entretien chaussures huile de vison"
+  - "produttore cura scarpe olio di visone"
+  - "fabricante cuidado calzado aceite de visón"
+  - "日本 ミンクオイル 靴クリーム メーカー"
+  - "中国 貂油 鞋油 生产商"
+
+max_results: 25
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "mink oil"
+  - "shoe care"
+  - "shoe polish"
+  - "boot care"
+  - "shoe cream"
+  - "footwear care"
+  - "Nerzöl"
+  - "olej norkowy"
+  - "huile de vison"
+  - "olio di visone"
+  - "aceite de visón"
+  - "ミンクオイル"
+  - "貂油"
+
+exclude_keywords:
+  - "retail"
+  - "consumer"
+  - "shop"
+  - "amazon"
+  - "ebay"
+  - "blog"
+  - "news"
+  - "review"
+  - "market report"
+  - "directory"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 14
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: ""
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

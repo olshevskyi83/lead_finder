@@ -1,0 +1,63 @@
+queries:
+  - "oleochemical manufacturer Poland"
+  - "cosmetic ingredients supplier Poland"
+  - "leather chemical supplier Poland"
+  - "shoe care manufacturer Poland"
+  - "animal health ingredient supplier Poland"
+  - "specialty chemical distributor Poland"
+  - "emollient raw material supplier Poland"
+  - "industrial oils supplier Poland"
+  - "producent oleochemiczny Polska"
+  - "dostawca surowców kosmetycznych Polska"
+  - "dostawca chemii skórzanej Polska"
+  - "producent środków do pielęgnacji obuwia Polska"
+  - "dystrybutor chemii specjalistycznej Polska"
+  - "surowce do pielęgnacji skóry Polska"
+  - "surowce dla weterynarii Polska"
+  - "tłuszcze techniczne producent Polska"
+
+max_results: 20
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "pl-pl"
+
+include_keywords:
+  - "manufacturer"
+  - "supplier"
+  - "distributor"
+  - "producent"
+  - "dostawca"
+  - "dystrybutor"
+  - "surowce kosmetyczne"
+  - "chemia skórzana"
+  - "oleochemiczny"
+
+exclude_keywords:
+  - "sklep"
+  - "detal"
+  - "blog"
+  - "aktualności"
+  - "raport"
+  - "katalog"
+  - "praca"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: "Europe"
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

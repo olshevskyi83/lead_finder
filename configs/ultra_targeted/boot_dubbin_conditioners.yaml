@@ -1,0 +1,68 @@
+queries:
+  - "dubbin manufacturer"
+  - "boot grease manufacturer"
+  - "boot conditioner manufacturer"
+  - "leather balm manufacturer footwear"
+  - "boot wax manufacturer"
+  - "heavy duty leather conditioner supplier"
+  - "work boot care manufacturer"
+  - "waterproof leather grease manufacturer"
+  - "Dubbin Hersteller"
+  - "Stiefelfett Hersteller"
+  - "Lederbalsam Hersteller Schuhe"
+  - "producent dubbin"
+  - "producent tłuszcz do butów skórzanych"
+  - "fabricant graisse chaussures cuir"
+  - "fabricant baume cuir bottes"
+  - "produttore grasso per stivali pelle"
+  - "fabricante grasa cuero botas"
+  - "日本 ブーツ レザーコンディショナー メーカー"
+  - "中国 皮靴油脂 护理 生产商"
+
+max_results: 25
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "dubbin"
+  - "boot grease"
+  - "boot conditioner"
+  - "leather balm"
+  - "boot wax"
+  - "waterproof leather"
+  - "Stiefelfett"
+  - "grasso per stivali"
+  - "レザーコンディショナー"
+
+exclude_keywords:
+  - "retail"
+  - "consumer"
+  - "amazon"
+  - "ebay"
+  - "shop"
+  - "blog"
+  - "news"
+  - "review"
+  - "directory"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 14
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: ""
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

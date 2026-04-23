@@ -1,0 +1,65 @@
+queries:
+  - "specialty oils distributor personal care"
+  - "specialty oils distributor leather care"
+  - "animal derived oils distributor"
+  - "natural oils distributor industrial applications"
+  - "specialty fats distributor cosmetics"
+  - "raw material distributor leather treatment"
+  - "ingredient distributor specialty lipids"
+  - "chemical distributor specialty oils"
+  - "Distributor Spezialöle Körperpflege"
+  - "Spezialöle Distributor Lederpflege"
+  - "dystrybutor oleje specjalistyczne kosmetyka"
+  - "dystrybutor surowce do pielęgnacji skóry"
+  - "distributeur huiles spéciales cosmétique"
+  - "distributeur huiles spéciales cuir"
+  - "distributore oli speciali cosmetica"
+  - "distribuidor aceites especiales cosmética"
+  - "日本 特殊オイル 商社 化粧品"
+  - "中国 特种油脂 分销商 化妆品"
+
+max_results: 25
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "specialty oils"
+  - "specialty fats"
+  - "distributor"
+  - "raw material distributor"
+  - "ingredient distributor"
+  - "specialty lipids"
+  - "leather care"
+  - "personal care"
+
+exclude_keywords:
+  - "retail"
+  - "consumer"
+  - "shop"
+  - "blog"
+  - "news"
+  - "market report"
+  - "directory"
+  - "jobs"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 14
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: ""
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

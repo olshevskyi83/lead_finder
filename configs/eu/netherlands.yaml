@@ -1,0 +1,60 @@
+queries:
+  - "oleochemical manufacturer Netherlands"
+  - "cosmetic ingredients supplier Netherlands"
+  - "leather chemical supplier Netherlands"
+  - "shoe care manufacturer Netherlands"
+  - "animal health ingredient supplier Netherlands"
+  - "specialty chemical distributor Netherlands"
+  - "emollient raw material supplier Netherlands"
+  - "industrial oils supplier Netherlands"
+  - "oleochemische fabrikant Nederland"
+  - "leverancier cosmetische grondstoffen Nederland"
+  - "leverancier leerchemicaliën Nederland"
+  - "schoenverzorging fabrikant Nederland"
+  - "distributeur speciale chemie Nederland"
+  - "grondstoffen persoonlijke verzorging Nederland"
+  - "grondstoffen diergezondheid Nederland"
+  - "industriële oliën leverancier Nederland"
+
+max_results: 20
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "nl-nl"
+
+include_keywords:
+  - "fabrikant"
+  - "leverancier"
+  - "distributeur"
+  - "cosmetische grondstoffen"
+  - "leerchemicaliën"
+  - "oleochemische"
+
+exclude_keywords:
+  - "winkel"
+  - "retail"
+  - "blog"
+  - "nieuws"
+  - "rapport"
+  - "directory"
+  - "vacature"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: "Europe"
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

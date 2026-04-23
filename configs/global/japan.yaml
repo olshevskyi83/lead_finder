@@ -1,0 +1,63 @@
+queries:
+  - "oleochemical manufacturer Japan"
+  - "cosmetic ingredient supplier Japan"
+  - "leather chemical supplier Japan"
+  - "shoe care manufacturer Japan"
+  - "animal health ingredient supplier Japan"
+  - "specialty chemical distributor Japan"
+  - "emollient raw material supplier Japan"
+  - "industrial oils supplier Japan"
+  - "日本 油脂化学 メーカー"
+  - "日本 化粧品原料 サプライヤー"
+  - "日本 皮革化学 会社"
+  - "日本 靴ケア メーカー"
+  - "日本 特殊化学品 商社"
+  - "日本 エモリエント 原料"
+  - "日本 動物用 原料 サプライヤー"
+  - "日本 工業用油脂 会社"
+
+max_results: 25
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "jp-jp"
+
+include_keywords:
+  - "manufacturer"
+  - "supplier"
+  - "distributor"
+  - "メーカー"
+  - "サプライヤー"
+  - "商社"
+  - "化粧品原料"
+  - "皮革化学"
+  - "油脂化学"
+  - "工業用油脂"
+
+exclude_keywords:
+  - "小売"
+  - "ショップ"
+  - "ブログ"
+  - "ニュース"
+  - "レポート"
+  - "求人"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: "Japan"
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

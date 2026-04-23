@@ -1,0 +1,61 @@
+queries:
+  - "oleochemical manufacturer Italy"
+  - "cosmetic ingredients supplier Italy"
+  - "leather chemical supplier Italy"
+  - "shoe care manufacturer Italy"
+  - "animal health ingredient supplier Italy"
+  - "specialty chemical distributor Italy"
+  - "emollient raw material supplier Italy"
+  - "industrial oils supplier Italy"
+  - "produttore oleochimico Italia"
+  - "fornitore ingredienti cosmetici Italia"
+  - "fornitore chimica per pelle Italia"
+  - "produttore prodotti cura scarpe Italia"
+  - "distributore chimica speciale Italia"
+  - "materie prime cosmetiche Italia"
+  - "materie prime veterinarie Italia"
+  - "oli industriali fornitore Italia"
+
+max_results: 20
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "it-it"
+
+include_keywords:
+  - "produttore"
+  - "fornitore"
+  - "distributore"
+  - "ingredienti cosmetici"
+  - "chimica per pelle"
+  - "oleochimico"
+  - "materie prime"
+
+exclude_keywords:
+  - "negozio"
+  - "shop"
+  - "blog"
+  - "notizie"
+  - "rapporto"
+  - "directory"
+  - "lavoro"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: "Europe"
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

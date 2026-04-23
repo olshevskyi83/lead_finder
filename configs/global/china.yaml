@@ -1,0 +1,64 @@
+queries:
+  - "oleochemical manufacturer China"
+  - "cosmetic ingredient supplier China"
+  - "leather chemical supplier China"
+  - "shoe care manufacturer China"
+  - "animal health ingredient supplier China"
+  - "specialty chemical distributor China"
+  - "emollient raw material supplier China"
+  - "industrial oils supplier China"
+  - "中国 油脂化工 生产商"
+  - "中国 化妆品原料 供应商"
+  - "中国 皮革化工 供应商"
+  - "中国 鞋油 生产商"
+  - "中国 特种化学品 分销商"
+  - "中国 润肤剂 原料 供应商"
+  - "中国 动物保健 原料 供应商"
+  - "中国 工业油脂 供应商"
+
+max_results: 25
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "cn-zh"
+
+include_keywords:
+  - "manufacturer"
+  - "supplier"
+  - "distributor"
+  - "生产商"
+  - "供应商"
+  - "分销商"
+  - "化妆品原料"
+  - "皮革化工"
+  - "油脂化工"
+  - "动物保健"
+
+exclude_keywords:
+  - "零售"
+  - "商店"
+  - "博客"
+  - "新闻"
+  - "报告"
+  - "目录"
+  - "招聘"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: "China"
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

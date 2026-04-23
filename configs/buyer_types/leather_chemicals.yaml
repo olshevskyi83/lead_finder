@@ -1,0 +1,51 @@
+queries:
+  - "leather chemical supplier"
+  - "tannery chemicals manufacturer"
+  - "fatliquor supplier"
+  - "leather finishing chemicals supplier"
+  - "leather auxiliaries manufacturer"
+  - "leather care raw materials supplier"
+  - "shoe leather treatment chemicals"
+  - "leather conditioner raw material"
+  - "specialty leather chemicals distributor"
+  - "tannery raw materials supplier"
+
+max_results: 20
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "leather chemicals"
+  - "tannery"
+  - "fatliquor"
+  - "leather finishing"
+  - "leather auxiliaries"
+  - "shoe care"
+
+exclude_keywords:
+  - "retail"
+  - "consumer"
+  - "shop"
+  - "blog"
+  - "news"
+  - "report"
+  - "directory"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

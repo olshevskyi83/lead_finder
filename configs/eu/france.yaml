@@ -1,0 +1,61 @@
+queries:
+  - "oleochemical manufacturer France"
+  - "cosmetic ingredients supplier France"
+  - "leather chemical supplier France"
+  - "shoe care manufacturer France"
+  - "animal health ingredient supplier France"
+  - "specialty chemical distributor France"
+  - "emollient raw material supplier France"
+  - "industrial oils supplier France"
+  - "fabricant oléochimie France"
+  - "fournisseur ingrédients cosmétiques France"
+  - "fournisseur chimie du cuir France"
+  - "fabricant entretien chaussures France"
+  - "distributeur chimie de spécialité France"
+  - "matières premières cosmétique France"
+  - "matières premières vétérinaires France"
+  - "huiles industrielles fournisseur France"
+
+max_results: 20
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "fr-fr"
+
+include_keywords:
+  - "fabricant"
+  - "fournisseur"
+  - "distributeur"
+  - "ingrédients cosmétiques"
+  - "chimie du cuir"
+  - "oléochimie"
+  - "matières premières"
+
+exclude_keywords:
+  - "boutique"
+  - "magasin"
+  - "blog"
+  - "actualités"
+  - "rapport"
+  - "annuaire"
+  - "emploi"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: "Europe"
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

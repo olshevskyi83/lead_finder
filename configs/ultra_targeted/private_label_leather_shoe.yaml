@@ -1,0 +1,66 @@
+queries:
+  - "private label leather care manufacturer"
+  - "private label shoe care manufacturer"
+  - "OEM leather conditioner manufacturer"
+  - "white label shoe cream manufacturer"
+  - "contract manufacturer leather balm"
+  - "private label boot care products"
+  - "OEM footwear care products"
+  - "contract manufacturer mink oil products"
+  - "Private Label Lederpflege Hersteller"
+  - "OEM Schuhpflege Hersteller"
+  - "producent private label pielęgnacja skóry"
+  - "OEM pielęgnacja obuwia producent"
+  - "fabricant marque blanche entretien cuir"
+  - "OEM entretien chaussures fabricant"
+  - "produttore private label cura pelle"
+  - "fabricante marca blanca cuidado cuero"
+  - "日本 OEM レザーケア メーカー"
+  - "中国 OEM 皮革护理 生产商"
+
+max_results: 25
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "private label"
+  - "OEM"
+  - "white label"
+  - "contract manufacturer"
+  - "leather care"
+  - "shoe care"
+  - "leather balm"
+  - "footwear care"
+
+exclude_keywords:
+  - "retail"
+  - "consumer"
+  - "shop"
+  - "amazon"
+  - "ebay"
+  - "blog"
+  - "news"
+  - "report"
+  - "directory"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 14
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: ""
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

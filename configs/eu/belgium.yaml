@@ -1,0 +1,62 @@
+queries:
+  - "oleochemical manufacturer Belgium"
+  - "cosmetic ingredients supplier Belgium"
+  - "leather chemical supplier Belgium"
+  - "shoe care manufacturer Belgium"
+  - "animal health ingredient supplier Belgium"
+  - "specialty chemical distributor Belgium"
+  - "emollient raw material supplier Belgium"
+  - "industrial oils supplier Belgium"
+  - "fabricant oléochimie Belgique"
+  - "fournisseur ingrédients cosmétiques Belgique"
+  - "fournisseur chimie du cuir Belgique"
+  - "distributeur chimie de spécialité Belgique"
+  - "matières premières cosmétique Belgique"
+  - "oleochemische fabrikant België"
+  - "leverancier cosmetische grondstoffen België"
+  - "distributeur speciale chemie België"
+
+max_results: 20
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "wt-wt"
+
+include_keywords:
+  - "fabricant"
+  - "fournisseur"
+  - "distributeur"
+  - "fabrikant"
+  - "leverancier"
+  - "oléochimie"
+  - "cosmetische grondstoffen"
+
+exclude_keywords:
+  - "boutique"
+  - "winkel"
+  - "blog"
+  - "news"
+  - "rapport"
+  - "directory"
+  - "emploi"
+  - "vacature"
+
+blocked_domains: []
+
+strict_company_mode: true
+min_score_keep: 13
+drop_if_no_email_and_no_linkedin: false
+prefer_domain_email: true
+
+region_name: "Europe"
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""

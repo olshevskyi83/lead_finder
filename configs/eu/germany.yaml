@@ -1,0 +1,76 @@
+queries:
+  - "oleochemical manufacturer Germany"
+  - "cosmetic ingredients supplier Germany"
+  - "leather chemical supplier Germany"
+  - "shoe care manufacturer Germany"
+  - "animal health ingredient supplier Germany"
+  - "specialty chemical distributor Germany"
+  - "emollient raw material supplier Germany"
+  - "industrial oils supplier Germany"
+  - "Oleochemie Hersteller Deutschland"
+  - "Kosmetikrohstoffe Lieferant Deutschland"
+  - "Lederchemie Lieferant Deutschland"
+  - "Schuhpflege Hersteller Deutschland"
+  - "Spezialchemie Distributor Deutschland"
+  - "Rohstoffe Körperpflege Deutschland"
+  - "tiergesundheit rohstoffe deutschland"
+  - "Fettchemie Hersteller Deutschland"
+  - "Nerzöl Hersteller"
+
+max_results: 50
+min_score_keep: 18
+sleep_min: 0.3
+sleep_max: 0.8
+ddgs_backend: "auto"
+ddgs_region: "de-de"
+
+include_keywords:
+  - "manufacturer"
+  - "supplier"
+  - "distributor"
+  - "raw materials"
+  - "ingredients"
+  - "oleochemical"
+  - "Oleochemie"
+  - "Kosmetikrohstoffe"
+  - "Lederchemie"
+  - "Schuhpflege"
+
+exclude_keywords:
+  - "retail"
+  - "shop"
+  - "blog"
+  - "news"
+  - "market report"
+  - "directory"
+  - "stellenangebot"
+  - "karriere"
+
+blocked_domains: []
+prefer_domain_email: true
+
+region_name: "Europe"
+drop_country_mismatch: false
+
+skip_seen_domains: true
+seen_domains_file: "seen_domains.txt"
+
+append_to_master: true
+master_csv: "master_companies.csv"
+master_jsonl: "master_companies.jsonl"
+
+skip_seen_company_names: false
+seen_company_names_file: ""
+
+drop_if_no_email_and_no_linkedin: false
+
+strict_company_mode: true
+drop_directory_like_pages: true
+drop_article_like_pages: true
+drop_job_like_pages: true
+drop_shop_like_pages: true
+require_company_like_name: true
+require_relevance_signal: true
+penalize_free_email_only: true
+require_company_identity: true
+max_contact_pages: 3
